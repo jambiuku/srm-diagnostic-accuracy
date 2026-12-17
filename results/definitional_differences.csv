@@ -1,0 +1,4 @@
+classifier,random_minus_grouped,grouped_minus_LOSO,random_minus_bound
+KNN,8.7916,0.3611,9.35412
+RF,10.6944,0.4653,11.6597
+SVM,4.5625,0.7014,5.15282

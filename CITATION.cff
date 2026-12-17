@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "Diagnostic accuracy as a measurand: code and data"
+message: "If you use these files, please cite the paper named in README.md and this repository."
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/jambiuku/srm-diagnostic-accuracy"
+abstract: >-
+  Simulation model, data and analysis code for the evaluation of open-switch fault diagnosis in an 8/6 switched
+  reluctance motor drive: drive model in C with a nonideal asymmetric bridge, finite-element flux-linkage table,
+  2700 independent runs with their random seeds, evaluation procedures, structural bound and uncertainty budget.
+keywords:
+  - switched reluctance motor
+  - open-circuit fault
+  - fault diagnosis
+  - measurement uncertainty
+  - observability
+  - Monte Carlo method
+authors:
+  - family-names: Sánchez
+    given-names: Franklin
+    affiliation: Universidad de las Fuerzas Armadas ESPE
+  - family-names: Milanés-Montero
+    given-names: María Isabel
+    affiliation: Universidad de Extremadura
+  - family-names: Romero-Cadaval
+    given-names: Enrique
+    affiliation: Universidad de Extremadura
+  - family-names: Navas-Fonseca
+    given-names: Alex
+    affiliation: Universidad de Chile

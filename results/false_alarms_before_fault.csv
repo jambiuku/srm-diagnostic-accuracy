@@ -1,0 +1,13 @@
+sensors,classifier,windows_called_faulty_of_900
+S8,RF,0
+S8,KNN,0
+S8,SVM,0
+S10,RF,0
+S10,KNN,0
+S10,SVM,0
+V,RF,0
+V,KNN,0
+V,SVM,0
+VI,RF,0
+VI,KNN,0
+VI,SVM,0

@@ -1,0 +1,11 @@
+sensors,method,realizations,mean,u_B,realizations_with_any_error
+S8,KNN,300,77.5094,0.597909,300
+S10,KNN,300,100,0,0
+V,KNN,300,100,0,0
+VI,KNN,300,100,0,0
+S8,SVM,300,78.0385,0.657195,300
+S10,SVM,300,100,0,0
+V,SVM,300,100,0,0
+VI,SVM,300,100,0,0
+V,rule,1000,100,0,0
+VI,rule,1000,100,0,0
