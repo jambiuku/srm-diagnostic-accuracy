@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "Diagnostic accuracy as a measurand: code and data"
 message: "If you use these files, please cite the paper named in README.md and this repository."
 type: software
-version: 1.0.0
+version: 1.0.1
 license: MIT
 repository-code: "https://github.com/jambiuku/srm-diagnostic-accuracy"
 abstract: >-
