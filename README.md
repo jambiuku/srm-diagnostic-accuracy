@@ -120,10 +120,12 @@ position and writes `motor/flux_table.csv`, the table that the drive reads. `mot
 finite-element program (needs `pip install triangle`) with the same geometry and steel; the two flux linkages of the
 excited phase differ by less than 1.2 % of full scale (`independent_fe_table.csv`).
 
-The inductance of the laboratory motor was read with a multimeter at two positions: 30.60 mH unaligned and 163.95 mH
-aligned. The model gives 27.6 and 326 mH at 0.5 A. Section IV-A of the paper explains why the aligned reading cannot
-test the model. `motor/larger_gap_table.csv` is the table of the same motor with a larger air gap, for which the aligned
-inductance equals this reading. The step `assumptions` repeats the test runs with it.
+The inductance of the laboratory motor was read at standstill with the multimeter of an NI ELVIS II station (1 V peak at
+1 kHz, range up to 100 mH): 30.60 mH unaligned and 163.95 mH aligned. The model gives 27.6 and 326 mH at 0.5 A. The
+paper does not use these readings: the aligned one is above the range of the instrument, and the test signal magnetizes
+the iron to less than 1 mT, where the permeability is much lower than at working currents. `motor/larger_gap_table.csv`
+is the table of the same motor with a larger air gap (0.62 instead of 0.28 mm), for which the aligned inductance equals
+this reading. The step `assumptions` repeats the test runs with it; the conclusions of the paper are the same.
 
 ## Notes on repeatability
 
